@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Chat App</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="phone">Phone</string>
+    <string name="already_have_an_account">"Already have an account? "</string>
+    <string name="login">Login</string>
+    <string name="signup">SignUp</string>
+    <string name="signup_title">SIGNUP</string>
+    <string name="shopsy_application">Shopsy Application</string>
+    <string name="login_title">LOGIN</string>
+    <string name="login_btn">LOGIN</string>
+    <string name="signup_txt_btn">SignUp</string>
+    <string name="forgot_password">Forgot Password ?</string>
+    <string name="create_an_account">"Create an account ? "</string>
+    <string name="_9786436580">Enter User name</string>
+    <string name="enter_a_message">Enter a message...</string>
+    <string name="new_password">New Password</string>
+    <string name="save">Save</string>
+    <string name="reset_password">Reset Password</string>
+</resources>

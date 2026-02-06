@@ -1,0 +1,138 @@
+OPERATING SYSTEM :
+
+1. Operating system is a collection of software that manages a computer’s hardware and software by allocating 
+   resources, memory, CPU, input/output devices and file storage.
+
+2. A user interacts with an operating system through a user interface (UI), which gives commands in a language the OS can understand. The UI can be            
+   either a graphical user interface (GUI) or a command-line interface (CLI). 
+
+3. All computer systems needs at least one operating system to perform tasks, run applications and interact with the hardware.
+
+4. Microsoft Windows is the most widely used operating system worldwide.
+   Apple’s macOS ranks second in this category.
+   Android is the mostly used one in the mobile OS category.
+   Apple’s iOS holds the second spot.
+   In the world of open source software, Linux is the most popular one for the organizations and individuals by its flexibility and security.  
+
+FUNCTIONS OF OPERATING SYSTEM :
+
+1. Process Management
+2. Memory Management
+3. File System Management
+4. Device Management
+5. Security and Access Control
+6. Networking
+7. Error Detection and Handling
+8. Resource Allocation
+9. System Performance monitoring
+
+COMPONENTS OF AN OPERATING SYSTEM :
+
+1. Kernel - It is the central component of the OS. It enables interaction between the hardware and software.
+2. Process scheduler - It allocates the CPU time to processes and managing multi tasking.
+3. Memory manager - It allocates and deallocates memory to processes and managing both RAM and virtual memory.
+4. File system manager - It organizes, retrieves and secure files across various file systems.
+5. IO devices - It provides data communication between the system and the external devices.
+6. User interface - OS provides an interface(CLI or GUI) for users to communicate with the systems, run computer programs and manage files.
+
+WINDOWS OPERATING SYSTEM :
+
+1. Windows Operating System (OS) is a graphical user interface (GUI) based operating system developed by Microsoft Corporation.
+2. It is designed to provide users with a user-friendly interface to interact with their computers.
+3. The first version of the Windows Operating System was introduced in 1985, and since then, it has undergone many updates and upgrades.
+
+LIST OF COMMANDS IN WINDOWS :
+
+1. cd -> This command is used to change the current directory.
+2. cls -> This command is used to clear the screen of any text or commands that were previously entered.
+3. dir -> This command is used to display a list of files and directories in the current directory.
+4. move -> This command is used to move a file from one location to another.
+5. ipconfig -> This command displays the current network configuration of your computer, including the IP address, subnet mask, and default gateway.
+6. ping -> This command is used to test the connection between your computer and another device on the network. 
+7. nslookup -> This command is used to query the Domain Name System (DNS) to retrieve information about a specific domain or hostname.
+8. tracert -> This command is used to trace the path that data takes from your computer to another device on the network.
+9. sfc -> This command scans and repairs system files that have been corrupted or modified.(ADMINISTRATOR)
+10. attrib -> This command is used to change the attributes of a file or directory, such as read-only or hidden.
+11. copy -> This command is used to copy files and directories from one location to another.
+12. find -> This command is used to search for a specific string of text within a file.
+13. del -> This command is used to delete a file or directory.
+
+WINDOWS API :
+
+1. Win API is the foundational application programming interface (API).
+2. It allows a computer program to access the features of the Microsoft Windows operating system in which the program is running.
+3. The Windows API is a C language-based API.
+4. Functions and data structures are consumable through C syntax by including windows.h.
+5. Versions are Win16, Win32, Win32s(extension), Win64, WinCE.
+
+Win API FUNCTIONS :
+
+1. GetSystemMetrics() - It is used to retrieve the information about the system configuration setting to the windows operating system. 
+                        It is used to get the dimensions(height and width) of the screen in pixels. 
+                        Parameters are, all SM_CX* values are widths and all SM_CY* values are heights. 
+                        All settings designed to return Boolean data represent TRUE as any nonzero value, and FALSE as a zero value.
+
+2. GetDC() - HDC is the handle to the Device Context. 
+             Device context is a data structure used to store the information about the device's graphical output.
+             The GetDC function retrieves a handle to a device context (DC) for the content area of a specified window or for the entire screen.
+             Parameters are, A handle to the window(hWnd) whose DC is to be retrieved. If the value is NULL, GetDC retrieves the DC for the entire
+             screen.
+             The return value is handle to DC(success) or null(fail).
+
+3. CreateCompatibleDc() - This function creates a memory device context (DC) compatible with the specified device.
+                          Paramenters are, A handle to an existing DC(hdc). If this handle is NULL, the function creates a memory DC compatible with                                                     
+                          the application's current screen.
+                          The return value is the handle to a memory DC(success) or NULL(fails).
+
+4. CreateCompatibleBitmap() - This function creates a bitmap compatible with the device that is associated with the specified device context.
+                              Parameters are, hdc - A handle to a device context, The bitmap width in pixels, The bitmap height in pixels.
+                              The return value is (HBITMAP) handle to the compatible bitmap(success) or NULL(fails).
+
+5. SelectObject() - This function selects an bitmap(object) into the specified device context (DC). 
+                    The new object replaces the previous object of the same type.
+                    Parameters are, A handle to the DC, A handle to the object to be selected.
+                    Windows-based applications do not access the graphics hardware directly. Instead, GDI(Graphics Device Interface) interacts with
+                    device drivers. HGDIOBJ - Handle to the GDI Objects(it can be anything bitmap, brush or font ect.,)
+                    
+6. BitBlt() - This function copies the rectangle block of pixels from the specified source device context into a destination device context.
+              Parameters are, handle to destination device context(hdc), x and y of des hdc, width, height, x and y of source hdc.
+              SRCCOPY - Copies the source rectangle directly to the destination rectangle.
+              Returns non zero(success) or else zero (fails).
+
+7. DeleteObject() - Freeing all system resources associated with the object. After the object is deleted, the specified handle is no longer valid.
+
+8. DeleteDC() - This function deletes the specified device context (DC).
+
+9. ReleaseDC() - This function releases a device context (DC), freeing it for use by other applications.
+
+10. GetObject() - This function used to retrieve the instance of an object. It will contain the data such as the bitmap's width, height, and color
+                  format.
+
+11. DWORD - Double Word, calculating the memory size needed for a bitmap.
+
+12. GlobalAlloc() - This function used to allocate the memory for the bitmap.
+
+13. BITMAPINFOHEADER - It is a structure contains information about the dimensions and color format of a bitmap.
+
+14. BITMAPFILEHEADER - It is a structure contains information about the file that contains a bitmap such as type, size, layout.
+
+15. GetDIBits() - This function retrieves the bits of the specified compatible bitmap and copies them into a buffer as a DIB(Device Independent 
+                  bitmap) using the specified format.
+
+16. GlobalLock() - Locks a global memory object and returns a pointer to the first byte of the object's memory block.
+
+17. GlobalFree() - Frees the specified global memory object and invalidates its handle.
+
+18. GlobalUnLock() - Decrements the lock count associated with a memory object.
+
+A Dynamic Link Library (DLL) is a file containing code and data that can be used by multiple programs on Windows.
+User32.dll -  Provides functions for managing the user interface. 
+Gdi32.dll: Provides functions for drawing graphics.
+
+COMPILER :
+
+1. MinGW ("Minimalist GNU for Windows"), also called mingw32, is a free and open source software development environment to create Microsoft Windows applications.
+2. It includes GCC (GNU Compiler Collection). GNU stands for GNU's Not Unix is a free and open source operating system developed by GNU Project.
+3. GCC is a collection of compilers from the GNU Project that support various programming languages, hardware architectures, and operating systems.
+
+

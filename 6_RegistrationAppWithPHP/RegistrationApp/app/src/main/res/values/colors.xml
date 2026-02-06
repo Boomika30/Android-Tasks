@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="violet">#5D15C1</color>
+    <color name="lviolet">#8F61CE</color>
+    <color name="lash">#E9EFEDED</color>
+    <color name="ash">#CF858484</color>
+</resources>

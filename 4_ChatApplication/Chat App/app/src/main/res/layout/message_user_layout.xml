@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:elevation="8dp"
+        app:cardCornerRadius="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:padding="20dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Whom to message ?"
+                android:textSize="19sp"
+                android:textAllCaps="true"
+                android:layout_gravity="center"
+                android:textStyle="bold"
+                android:textColor="@color/light_blue" />
+
+            <EditText
+                android:id="@+id/edt_mesg_username"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_file"
+                android:layout_marginStart="20dp"
+                android:textColor="@color/black"
+                android:layout_marginEnd="20dp"
+                android:layout_marginTop="5dp"
+                android:padding="12dp" />
+
+            <Button
+                android:id="@+id/btn_username_mesg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Message"
+                android:textAllCaps="true"
+                android:layout_gravity="center"
+                android:textStyle="bold"
+                android:backgroundTint="@color/violet"
+                style="@style/Widget.Material3.CardView.Outlined"
+                android:layout_margin="10dp"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

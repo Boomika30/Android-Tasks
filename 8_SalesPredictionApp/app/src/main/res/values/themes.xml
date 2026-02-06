@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SalesPredictionApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+    </style>
+
+    <style name="Theme.SalesPredictionApp" parent="Base.Theme.SalesPredictionApp" />
+
+
+    <style name="DatePickerTheme" parent="@style/ThemeOverlay.MaterialComponents.MaterialCalendar">
+        <item name="colorPrimary">@color/end</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSurface">@color/pink</item>
+        <item name="colorOnSurface">@color/black</item>
+    </style>
+
+</resources>
